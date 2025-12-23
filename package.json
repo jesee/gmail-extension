@@ -1,0 +1,21 @@
+{
+  "name": "gmail-multi-account-reader",
+  "version": "1.0.0",
+  "description": "Firefox extension for managing multiple Gmail accounts",
+  "scripts": {
+    "build": "web-ext build",
+    "lint": "web-ext lint",
+    "start": "web-ext run"
+  },
+  "devDependencies": {
+    "web-ext": "^9.2.0"
+  },
+  "keywords": [
+    "gmail",
+    "firefox",
+    "extension",
+    "email"
+  ],
+  "author": "",
+  "license": "MIT"
+}

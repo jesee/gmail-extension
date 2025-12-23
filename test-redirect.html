@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Get Redirect URI</title>
+</head>
+<body>
+    <h1>Firefox Extension Redirect URI</h1>
+    <button onclick="getRedirectURI()">Get Redirect URI</button>
+    <pre id="result"></pre>
+
+    <script>
+        async function getRedirectURI() {
+            if (typeof browser !== 'undefined' && browser.identity) {
+                const redirectUri = browser.identity.getRedirectURL();
+                document.getElementById('result').textContent = redirectUri;
+                console.log('Redirect URI:', redirectUri);
+            } else {
+                document.getElementById('result').textContent = 'browser.identity API not available. Open this page from the extension context.';
+            }
+        }
+    </script>
+</body>
+</html>
